@@ -6,6 +6,6 @@ https://pouyamiri.com/blog
 
 ### Current interests
 
-- Mechanistic Interpretability and SAEs
+- Mechanistic Interpretability
 - Optimising LLM inference on edge-devices
 - AI-native interfaces
