@@ -8,4 +8,4 @@ https://pouyamiri.com/blog
 
 - Mechanistic Interpretability
 - Optimising LLM inference on edge-devices
-- AI-native interfaces
+- Agent Swarms
