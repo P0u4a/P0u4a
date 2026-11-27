@@ -6,6 +6,6 @@ https://pouyamiri.com/blog
 
 ### Current interests
 
-- Mechanistic Interpretability
-- Optimising LLM inference on edge-devices
-- Agent Swarms
+- Alignment (in particular loss of control)
+- Agent swarm dynamics
+- Optimising LLM inference on consumer hardware
